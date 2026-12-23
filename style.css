@@ -1,0 +1,19 @@
+header {
+	text-decoration-line: underline;
+	color: blue;
+	text-align: center;
+}
+
+body {
+	background: lightgray;
+}
+
+ .container { 
+ 	display: flex; 
+ 	flex-wrap: wrap; gap: 16px; 
+}
+  .card { 
+  	width: 250px; 
+  	padding: 16px; 
+  	border: 1px solid; 
+  	border-radius: 8px; }
